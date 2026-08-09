@@ -1,0 +1,69 @@
+.form-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.field-label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.phone-input-wrapper {
+  display: flex;
+  align-items: center;
+  background-color: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.phone-input-wrapper:focus-within {
+  border-color: var(--accent-bright);
+  box-shadow: 0 0 0 3px rgba(0, 229, 255, 0.25);
+}
+
+.country-code-badge {
+  padding: 0 14px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.04);
+  border-right: 1px solid var(--input-border);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent-bright);
+  user-select: none;
+}
+
+.phone-input-field {
+  flex: 1;
+  height: 46px;
+  padding: 0 14px;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  font-weight: 400;
+  width: 100%;
+}
+
+.phone-input-field::placeholder {
+  color: var(--input-placeholder);
+}
+
+.has-error .phone-input-wrapper {
+  border-color: #FF3366;
+}
+
+.field-error-msg {
+  font-size: 0.78rem;
+  color: #FF3366;
+  font-weight: 500;
+  margin-top: 2px;
+}

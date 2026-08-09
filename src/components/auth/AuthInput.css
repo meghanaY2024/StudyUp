@@ -1,0 +1,75 @@
+.auth-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+}
+
+.auth-input-wrapper {
+  display: flex;
+  align-items: center;
+  background-color: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: var(--radius-md);
+  position: relative;
+  overflow: hidden;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.auth-input-wrapper:focus-within {
+  border-color: var(--accent-bright);
+  box-shadow: 0 0 0 3px rgba(255, 31, 90, 0.25);
+}
+
+.auth-input-icon-left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 14px;
+  color: var(--accent-bright);
+  pointer-events: none;
+}
+
+.auth-input-field {
+  flex: 1;
+  height: 46px;
+  padding: 0 14px;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  width: 100%;
+}
+
+.auth-input-field::placeholder {
+  color: var(--input-placeholder);
+}
+
+.auth-password-toggle-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 14px;
+  color: var(--text-muted);
+  transition: color var(--transition-fast);
+}
+
+.auth-password-toggle-btn:hover {
+  color: var(--accent-bright);
+}
+
+.auth-password-toggle-btn:focus-visible {
+  outline: 2px solid var(--accent-bright);
+}
+
+.has-error .auth-input-wrapper {
+  border-color: var(--accent-bright);
+}
+
+.auth-input-error-msg {
+  font-size: 0.78rem;
+  color: var(--accent-bright);
+  font-weight: 500;
+  margin-top: 2px;
+}

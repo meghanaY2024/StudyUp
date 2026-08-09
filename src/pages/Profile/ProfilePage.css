@@ -1,0 +1,470 @@
+/* Profile Page Root Layout */
+.studyup-profile-root {
+  min-height: 100vh;
+  background-color: #030101;
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 70px;
+  font-family: var(--font-sans, 'Inter', sans-serif);
+}
+
+.profile-container-body {
+  max-width: 935px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+.profile-main-column {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* ----------------------------------------------------
+   1. Profile Header Styling
+---------------------------------------------------- */
+.profile-header-card {
+  background: #0B0508;
+  border: 1px solid #1E1016;
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+}
+
+.profile-header-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.profile-avatar-large {
+  position: relative;
+  width: 130px;
+  height: 130px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  padding: 3px;
+  background: linear-gradient(135deg, #FF1F5A 0%, #FF7675 50%, #9b59b6 100%);
+}
+
+.avatar-img-large {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #12070C;
+  border: 3px solid #0B0508;
+}
+
+.verified-badge-overlay {
+  position: absolute;
+  bottom: 6px;
+  right: 6px;
+  background: #0B0508;
+  border-radius: 50%;
+  padding: 2px;
+}
+
+.profile-info-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.profile-name-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.profile-display-name {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  letter-spacing: -0.5px;
+}
+
+.profile-handle {
+  font-size: 0.95rem;
+  color: #8E8588;
+  font-weight: 500;
+}
+
+.role-badge {
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.role-badge.creator {
+  background: rgba(255, 31, 90, 0.15);
+  color: #FF1F5A;
+  border: 1px solid #FF1F5A;
+}
+
+.role-badge.learner {
+  background: rgba(30, 144, 255, 0.15);
+  color: #1e90ff;
+  border: 1px solid #1e90ff;
+}
+
+.profile-domain-tag {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #E2DBDD;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.profile-bio-text {
+  font-size: 0.95rem;
+  color: #C7BFC1;
+  line-height: 1.45;
+  max-width: 580px;
+}
+
+/* Resource Link Chips */
+.profile-resource-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 2px;
+}
+
+.resource-link-chip {
+  background: #14090F;
+  border: 1px solid #331A24;
+  color: #E2DBDD;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 4px 14px;
+  border-radius: 9999px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.resource-link-chip:hover {
+  border-color: #FF1F5A;
+  color: #FF1F5A;
+  background: rgba(255, 31, 90, 0.08);
+}
+
+/* Interests Pills Group */
+.profile-interests-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.interests-label {
+  font-size: 0.85rem;
+  color: #8E8588;
+  font-weight: 600;
+}
+
+.interests-pills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.interest-pill {
+  background: #180B12;
+  border: 1px solid #331723;
+  color: #FF1F5A;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 9999px;
+}
+
+/* Statistics Row */
+.profile-stats-row {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  margin-top: 4px;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.stat-value {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #FFFFFF;
+}
+
+.stat-label {
+  font-size: 0.88rem;
+  color: #8E8588;
+}
+
+/* Action Buttons */
+.profile-action-container {
+  margin-top: 8px;
+}
+
+.profile-follow-btn {
+  padding: 8px 32px;
+  border-radius: 9999px;
+  border: 1px solid #FF1F5A;
+  background: linear-gradient(135deg, #FF1F5A 0%, #DA1D4B 100%);
+  color: #FFFFFF;
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 16px rgba(255, 31, 90, 0.4);
+}
+
+.profile-follow-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(255, 31, 90, 0.6);
+}
+
+.profile-follow-btn.following {
+  background: #1D0D14;
+  border-color: #381926;
+  color: #8E8588;
+  box-shadow: none;
+}
+
+.profile-edit-btn,
+.profile-message-btn {
+  padding: 8px 24px;
+  border-radius: 9999px;
+  border: 1px solid #331A24;
+  background: #14090F;
+  color: #FFFFFF;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.profile-edit-btn:hover,
+.profile-message-btn:hover {
+  border-color: #FF1F5A;
+  background: #1C0B14;
+}
+
+/* ----------------------------------------------------
+   2. Profile Grid & Tabs Styling
+---------------------------------------------------- */
+.profile-grid-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.profile-tabs-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  border-top: 1px solid #1E1016;
+  border-bottom: 1px solid #1E1016;
+  padding: 4px 0;
+}
+
+.profile-tab-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  padding: 12px 0;
+  color: #8E8588;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.profile-tab-btn:hover {
+  color: #FFFFFF;
+}
+
+.profile-tab-btn.active {
+  color: #FF1F5A;
+}
+
+.profile-tab-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #FF1F5A;
+  border-radius: 2px;
+  box-shadow: 0 0 10px #FF1F5A;
+}
+
+/* 3-Column Media Grid */
+.profile-media-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.grid-media-item {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background: #0B0508;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #1E1016;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.grid-media-item:hover {
+  transform: translateY(-2px);
+  border-color: #FF1F5A;
+}
+
+.grid-media-content {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.grid-media-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.grid-reel-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(4px);
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.grid-item-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(3, 1, 1, 0.75);
+  backdrop-filter: blur(4px);
+  opacity: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  text-align: center;
+  transition: opacity 0.2s ease;
+}
+
+.grid-media-item:hover .grid-item-overlay {
+  opacity: 1;
+}
+
+.grid-item-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 6px;
+}
+
+.grid-item-domain {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #FF1F5A;
+  background: rgba(255, 31, 90, 0.15);
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.empty-grid-state {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  background: #0B0508;
+  border: 1px dashed #28121D;
+  border-radius: 16px;
+  color: #8E8588;
+}
+
+.empty-icon {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+/* ----------------------------------------------------
+   3. Responsive Breakpoints
+---------------------------------------------------- */
+@media (max-width: 768px) {
+  .profile-container-body {
+    padding: 16px;
+  }
+
+  .profile-header-card {
+    padding: 20px;
+  }
+
+  .profile-header-main {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .profile-avatar-large {
+    width: 100px;
+    height: 100px;
+  }
+
+  .profile-info-column {
+    align-items: center;
+  }
+
+  .profile-name-row {
+    justify-content: center;
+  }
+
+  .profile-stats-row {
+    gap: 24px;
+  }
+
+  .profile-media-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .profile-tabs-header {
+    gap: 24px;
+  }
+}

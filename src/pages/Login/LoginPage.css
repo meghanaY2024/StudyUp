@@ -1,0 +1,36 @@
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+}
+
+.login-button-container {
+  margin-top: 6px;
+}
+
+.auth-footer-msg {
+  text-align: center;
+  margin-top: 14px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.auth-footer-link {
+  color: var(--accent-bright);
+  font-weight: 600;
+  margin-left: 4px;
+  transition: color var(--transition-fast), text-decoration var(--transition-fast);
+  position: relative;
+  display: inline-block;
+}
+
+.auth-footer-link:hover {
+  color: var(--text-primary);
+  text-decoration: underline;
+}
+
+.auth-footer-link:focus-visible {
+  outline: 2px solid var(--accent-bright);
+  border-radius: 2px;
+}

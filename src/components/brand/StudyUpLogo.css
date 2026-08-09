@@ -1,0 +1,51 @@
+.studyup-logo-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  user-select: none;
+}
+
+.studyup-logo-mark-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.studyup-logo-svg {
+  filter: drop-shadow(0 0 14px rgba(255, 31, 90, 0.45));
+  transition: transform var(--transition-normal);
+}
+
+.studyup-logo-container:hover .studyup-logo-svg {
+  transform: scale(1.06);
+}
+
+.studyup-logo-text-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.studyup-wordmark {
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.studyup-wordmark-accent {
+  color: var(--accent-bright);
+  position: relative;
+  display: inline-block;
+  background: linear-gradient(135deg, #FF1F5A 0%, #DA1D4B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.studyup-logo-tagline {
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--text-muted);
+  margin-top: 4px;
+}

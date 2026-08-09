@@ -1,0 +1,232 @@
+/* Reels Page Root Layout */
+.studyup-reels-root {
+  height: 100vh;
+  background-color: #030101;
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  font-family: var(--font-sans, 'Inter', sans-serif);
+}
+
+.reels-page-viewport {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.reels-snap-feed {
+  height: 100%;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+.single-reel-card {
+  height: calc(100vh - 130px);
+  max-width: 480px;
+  margin: 0 auto;
+  position: relative;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  background-color: #000000;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #1E1016;
+}
+
+.reel-video-wrapper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* Right Actions Column */
+.reel-actions-column {
+  position: absolute;
+  right: 16px;
+  bottom: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  z-index: 10;
+}
+
+.reel-action-btn {
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  color: #FFFFFF;
+}
+
+.action-circle {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: rgba(11, 5, 8, 0.65);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.reel-action-btn:hover .action-circle {
+  transform: scale(1.1);
+  border-color: #FF1F5A;
+}
+
+.action-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+/* Bottom Overlay Info */
+.reel-overlay-bottom {
+  position: absolute;
+  left: 0;
+  right: 80px;
+  bottom: 24px;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 10;
+  background: linear-gradient(180deg, transparent 0%, rgba(3, 1, 1, 0.9) 100%);
+}
+
+.reel-creator-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.reel-creator-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #FF1F5A;
+}
+
+.reel-creator-names {
+  display: flex;
+  flex-direction: column;
+}
+
+.reel-creator-display {
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: #FFFFFF;
+}
+
+.reel-creator-handle {
+  font-size: 0.78rem;
+  color: #C7BFC1;
+}
+
+.reel-follow-chip {
+  padding: 4px 14px;
+  border-radius: 9999px;
+  border: 1px solid #FF1F5A;
+  background: #FF1F5A;
+  color: #FFFFFF;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-left: 6px;
+  transition: all 0.2s ease;
+}
+
+.reel-follow-chip.following {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.reel-domain-pill {
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #FF1F5A;
+  background: rgba(255, 31, 90, 0.2);
+  padding: 2px 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 31, 90, 0.4);
+}
+
+.reel-title-heading {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.reel-desc-paragraph {
+  font-size: 0.85rem;
+  color: #E2DBDD;
+  line-height: 1.35;
+  margin: 0;
+}
+
+/* Comment Drawer Modal */
+.modal-overlay-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(4px);
+  z-index: 200;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.comment-drawer-box {
+  width: 100%;
+  max-width: 500px;
+  background: #0B0508;
+  border: 1px solid #28121D;
+  border-radius: 20px 20px 0 0;
+  padding: 20px;
+  max-height: 50vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #180B12;
+}
+
+.drawer-header h3 {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #FFF;
+}
+
+.drawer-header button {
+  background: none;
+  border: none;
+  color: #8E8588;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.drawer-comments-list {
+  padding-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: #E2DBDD;
+  font-size: 0.88rem;
+}
